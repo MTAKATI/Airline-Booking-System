@@ -17,6 +17,7 @@
 		<dependency>
 			<groupId>com.saos</groupId>
 			<artifactId>common-lib</artifactId>
+			<version>${project.version}</version>
 		</dependency>
 
 		<dependency>
