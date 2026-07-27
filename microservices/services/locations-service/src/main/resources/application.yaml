@@ -8,8 +8,8 @@ spring:
   # Indented by two spaces to sit properly under 'spring'
   datasource:
     url: jdbc:mysql://localhost:3306/airline_location_db?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
-    username: root
-    password: password
+    username: ${DB_USERNAME:root} #root
+    password: ${DB_PASSWORD:} #10BillionR$
     driver-class-name: com.mysql.cj.jdbc.Driver
 
   jpa:
